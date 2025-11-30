@@ -1,6 +1,31 @@
 # 📚 PDF/DOCX Document Summarizer
 
+[![CI](https://github.com/nevin-py/pdf_summarize/actions/workflows/ci.yml/badge.svg)](https://github.com/nevin-py/pdf_summarize/actions)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+
 A Python tool that summarizes PDF and DOCX documents using **Ollama** with the **Gemma3:4b** model. It intelligently chunks documents into sections and provides concise summaries in a readable format.
+
+## Quickstart
+
+If you just want to try the project locally (best-effort, without pulling a model), you can inspect the example output included in `examples/sample_summary.md` — or run the minimal quickstart below.
+
+```bash
+# Create and activate a venv (fish shell)
+python -m venv venv
+. venv/bin/activate.fish
+
+# Install test/dev deps (fast) or full requirements
+pip install pytest ruff
+# Or, for full runtime features (PyPDF2, pdfplumber, python-docx, Ollama client):
+# pip install -r requirements.txt
+
+# Run unit tests
+pytest -q
+
+# NOTE: Full summarization requires Ollama installed and a model pulled.
+# See the 'Installation' section below for Ollama setup.
+```
 
 ## Features
 
